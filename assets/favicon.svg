@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#20283A"/>
+  <path fill="#F4C542" stroke="#684E2F" stroke-width="2" stroke-linejoin="round" d="m22 14 5-3h10l5 3 10 8-5 10-6-3v19H23V29l-6 3-5-10z"/>
+  <path fill="#FFF9EA" stroke="#684E2F" stroke-width="2" stroke-linejoin="round" d="m26 12 6 11 6-11z"/>
+  <path d="M24 44h16" stroke="#C99000" stroke-width="2" stroke-linecap="round"/>
+  <text x="32" y="37" text-anchor="middle" fill="#20283A" font-family="Arial, sans-serif" font-size="8.5" font-weight="900">MVM</text>
+  <circle cx="47" cy="47" r="9" fill="#FFF9EA" stroke="#20283A" stroke-width="2"/>
+  <path d="m43.5 47 2.2 2.2 4.8-5.2" fill="none" stroke="#20283A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

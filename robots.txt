@@ -1,0 +1,3 @@
+User-agent: *
+# Let crawlers read the HTML indexing directive and skip the assets folder.
+Disallow: /assets/
